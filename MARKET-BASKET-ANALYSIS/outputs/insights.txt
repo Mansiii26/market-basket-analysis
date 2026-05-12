@@ -1,0 +1,11 @@
+Key Insights:
+- Certain grocery items are frequently purchased together.
+- Strong association rules were identified using the Apriori algorithm.
+- Product bundling can improve cross-selling opportunities.
+- Frequently bought itemsets help optimize product placement strategies.
+
+Business Recommendations:
+- Place associated products closer together.
+- Use combo offers for frequently paired items.
+- Improve recommendation systems using association rules.
+- Focus marketing on high-support item combinations.
